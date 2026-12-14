@@ -3,189 +3,361 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lau Ka Ming | Resume</title>
+    <title>Lau Ka Ming | Mechatronics R&amp;D Engineer Resume</title>
+    <meta name="description" content="Resume of Lau Ka Ming (Ray) — Mechatronics R&amp;D Engineer specializing in Medical Robotics, Smart Devices, Advanced Prototyping, and ISO 13485 Design Control.">
     <style>
         :root {
-            --primary-color: #2c3e50;
-            --secondary-color: #3498db;
-            --text-color: #333;
-            --bg-color: #f8f9fa;
+            --primary-color: #1f3347;
+            --secondary-color: #2563eb;
+            --accent-bg: #eff6ff;
+            --text-color: #2d3748;
+            --muted-color: #5a6778;
+            --border-color: #e2e8f0;
+            --bg-color: #f4f6f9;
+        }
+        * {
+            box-sizing: border-box;
         }
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.45;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.48;
             color: var(--text-color);
             background-color: var(--bg-color);
             margin: 0;
-            padding: 0;
+            padding: 0 12px 32px;
+        }
+        .toolbar {
+            max-width: 880px;
+            margin: 16px auto 0;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--secondary-color);
+            color: #fff;
+            text-decoration: none;
+            border: none;
+            padding: 9px 16px;
+            border-radius: 6px;
+            font-size: 0.9em;
+            font-weight: 500;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.22);
+            transition: background 0.2s, transform 0.1s;
+        }
+        .btn:hover {
+            background: #1d4ed8;
+        }
+        .btn-secondary {
+            background: #fff;
+            color: var(--primary-color);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+        }
+        .btn-secondary:hover {
+            background: #f8fafc;
         }
         .container {
-            max-width: 900px;
-            margin: 24px auto;
+            max-width: 880px;
+            margin: 14px auto 0;
             background: #fff;
-            padding: 32px 36px;
+            padding: 32px 38px;
             border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
         }
         header {
             border-bottom: 2px solid var(--primary-color);
             padding-bottom: 16px;
             margin-bottom: 18px;
-            text-align: center;
+        }
+        .header-row {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+        .profile-pic {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2.5px solid var(--secondary-color);
+            flex-shrink: 0;
+        }
+        .header-text {
+            flex: 1;
+            text-align: left;
         }
         h1 {
             color: var(--primary-color);
-            margin-bottom: 5px;
-            font-size: 2.5em;
+            margin: 0 0 4px;
+            font-size: 2.05em;
+            letter-spacing: 0.03em;
+            line-height: 1.15;
+        }
+        .headline {
+            color: var(--secondary-color);
+            font-weight: 600;
+            font-size: 0.98em;
+            margin-bottom: 6px;
         }
         .contact-info {
-            color: #666;
-            font-size: 0.95em;
+            color: var(--muted-color);
+            font-size: 0.88em;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .contact-line {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 10px;
+        }
+        .contact-info a {
+            color: var(--muted-color);
+            text-decoration: none;
+        }
+        .contact-info a:hover {
+            color: var(--secondary-color);
+            text-decoration: underline;
+        }
+        section {
+            margin-bottom: 16px;
+        }
+        section:last-child {
+            margin-bottom: 0;
         }
         h2 {
-            color: var(--secondary-color);
-            border-bottom: 1px solid #eee;
-            padding-bottom: 6px;
-            margin-top: 18px;
-        }
-        .section-content {
-            margin-bottom: 14px;
-        }
-        h2,
-        .job-title,
-        .company-date {
+            color: var(--primary-color);
+            font-size: 1.05em;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            border-bottom: 1.5px solid var(--border-color);
+            padding-bottom: 4px;
+            margin: 16px 0 10px;
             break-after: avoid;
             page-break-after: avoid;
         }
-        li {
-            break-inside: avoid;
-            page-break-inside: avoid;
+        .summary {
+            margin: 0;
+            font-size: 0.94em;
+        }
+        .entry {
+            margin-bottom: 13px;
+        }
+        .entry:last-child {
+            margin-bottom: 0;
+        }
+        .entry-header {
+            break-after: avoid;
+            page-break-after: avoid;
         }
         .job-title {
-            font-weight: bold;
-            font-size: 1.1em;
+            font-weight: 700;
+            font-size: 1.02em;
             color: var(--primary-color);
         }
         .company-date {
             display: flex;
             justify-content: space-between;
+            align-items: baseline;
             gap: 16px;
-            color: #555;
+            color: var(--muted-color);
+            font-size: 0.92em;
             font-style: italic;
-            margin-bottom: 10px;
+            margin-bottom: 5px;
         }
         .company-date span:last-child {
             flex-shrink: 0;
-        }
-        ul {
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 5px;
-        }
-        .skills-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-        .skill-tag {
-            background-color: #e1f0fa;
-            color: var(--secondary-color);
-            padding: 5px 15px;
-            border-radius: 20px;
-            font-size: 0.9em;
+            font-style: normal;
             font-weight: 500;
         }
-        /* Header layout */
-        .header-row {
-            display: flex;
-            align-items: center;
-            gap: 25px;
-            justify-content: center;
+        ul {
+            margin: 4px 0 0;
+            padding-left: 18px;
         }
-        .profile-pic {
-            width: 110px;
-            height: 110px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 3px solid var(--secondary-color);
+        li {
+            margin-bottom: 4px;
+            font-size: 0.93em;
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+        .skill-groups {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            font-size: 0.92em;
+        }
+        .skill-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 6px;
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+        .skill-label {
+            font-weight: 600;
+            color: var(--primary-color);
+            min-width: 175px;
             flex-shrink: 0;
         }
-        .header-text {
-            text-align: left;
+        .skill-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            flex: 1;
         }
-        .header-text h1 {
-            margin-top: 0;
+        .skill-tag {
+            background-color: var(--accent-bg);
+            color: #1e40af;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 0.88em;
+            font-weight: 500;
         }
-        /* PDF download button */
-        #downloadBtn {
-            display: block;
-            margin: 20px 20px 0 auto;
-            background: var(--secondary-color);
-            color: #fff;
-            border: none;
-            padding: 10px 18px;
-            border-radius: 6px;
-            font-size: 0.9em;
-            cursor: pointer;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-            transition: background 0.2s;
+        .meta-list {
+            margin: 0;
+            padding-left: 18px;
         }
-        #downloadBtn:hover {
-            background: #2176c2;
+        .meta-list li {
+            margin-bottom: 4px;
+            font-size: 0.93em;
         }
-        #downloadBtn:disabled {
-            background: #999;
-            cursor: not-allowed;
+        .meta-list strong {
+            color: var(--primary-color);
+        }
+
+        @page {
+            size: A4;
+            margin: 11mm 13mm;
         }
         @media print {
-            #downloadBtn {
-                display: none;
-            }
             body {
                 background: #fff;
+                padding: 0;
+                font-size: 10pt;
+                line-height: 1.42;
+            }
+            .toolbar {
+                display: none;
             }
             .container {
                 margin: 0;
+                padding: 0;
                 box-shadow: none;
+                border-radius: 0;
                 max-width: none;
             }
+            header {
+                padding-bottom: 11px;
+                margin-bottom: 12px;
+            }
+            .profile-pic {
+                width: 78px;
+                height: 78px;
+            }
+            h1 {
+                font-size: 19pt;
+            }
+            .headline {
+                font-size: 10.2pt;
+                margin-bottom: 4px;
+            }
+            .contact-info {
+                font-size: 8.8pt;
+            }
+            h2 {
+                font-size: 10.2pt;
+                margin: 12px 0 7px;
+            }
+            section {
+                margin-bottom: 11px;
+            }
+            .entry {
+                margin-bottom: 9px;
+            }
+            li, .summary, .meta-list li {
+                font-size: 9.5pt;
+            }
+            .skill-label {
+                min-width: 158px;
+            }
+            .skill-tag {
+                background-color: #eff6ff !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+                padding: 1.5px 7px;
+                font-size: 8.4pt;
+            }
+            a {
+                color: var(--muted-color) !important;
+                text-decoration: none !important;
+            }
         }
-        @media (max-width: 600px) {
-            #downloadBtn {
-                margin: 10px;
+        @media (max-width: 640px) {
+            body {
+                padding: 0 8px 20px;
+            }
+            .toolbar {
+                justify-content: center;
+                margin-top: 12px;
             }
             .container {
-                margin: 10px;
-                padding: 20px;
-            }
-            .company-date {
-                flex-direction: column;
+                padding: 20px 18px;
             }
             .header-row {
                 flex-direction: column;
                 text-align: center;
+                gap: 12px;
             }
             .header-text {
                 text-align: center;
             }
+            .contact-line {
+                justify-content: center;
+            }
+            .company-date {
+                flex-direction: column;
+                gap: 2px;
+            }
+            .skill-label {
+                min-width: auto;
+                width: 100%;
+            }
         }
     </style>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
 </head>
 <body>
 
-<button id="downloadBtn" onclick="downloadPDF()">Download PDF</button>
+<div class="toolbar">
+    <a id="downloadBtn" class="btn" href="Lau_Ka_Ming_Resume.pdf" download="Lau_Ka_Ming_Resume.pdf">Download PDF</a>
+    <button type="button" class="btn btn-secondary" onclick="window.print()">Print</button>
+</div>
 
-<div class="container" id="resume">
+<main class="container" id="resume">
     <header>
         <div class="header-row">
             <img src="profile.jpg?v=2" alt="Lau Ka Ming" class="profile-pic">
             <div class="header-text">
                 <h1>LAU KA MING</h1>
+                <div class="headline">Mechatronics R&amp;D Engineer | Medical Robotics &amp; Smart Devices | Advanced Prototyping</div>
                 <div class="contact-info">
-                    laukmray@gmail.com | +852-92068918 | Hong Kong<br>
-                    Mechatronics R&D Engineer | Medical Robotics & Smart Devices | Advanced Prototyping
+                    <div class="contact-line">
+                        <span>Hong Kong</span>
+                        <span>&middot;</span>
+                        <a href="mailto:laukmray@gmail.com">laukmray@gmail.com</a>
+                        <span>&middot;</span>
+                        <span>+852-92068918</span>
+                    </div>
+                    <div class="contact-line">
+                        <a href="https://www.linkedin.com/in/raylkm/" target="_blank" rel="noopener">linkedin.com/in/raylkm</a>
+                        <span>&middot;</span>
+                        <a href="https://laukmray.github.io/resume/" target="_blank" rel="noopener">laukmray.github.io/resume</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -193,19 +365,21 @@
 
     <section>
         <h2>About Me</h2>
-        <p class="section-content">
-            Mechatronics R&D engineer with 9+ years of experience, developing surgical-robotics hardware at the Multi-Scale Medical Robotics Center (MRC). I take electromechanical devices from concept and prototyping to hardware used in active clinical studies, working with clinicians, firmware, and software engineers. Core tools are SolidWorks, Creo, STM32 sensor integration, and FDM, SLA, and SLS prototyping. Mechanical design and builds are controlled under an ISO 13485 quality system, with biocompatibility and risk inputs to ISO 10993 and ISO 14971.
+        <p class="summary">
+            Mechatronics R&amp;D engineer with 10+ years of experience, currently developing surgical-robotics hardware at the Multi-Scale Medical Robotics Center (MRC). I take electromechanical devices from concept and rapid prototyping through verification to hardware used in active clinical studies and mass production, working closely with clinicians, firmware, software, and manufacturing teams. Core tools include SolidWorks, Creo, thermal analysis, STM32 sensor integration, and FDM, SLA, and SLS prototyping. Mechanical design and builds are controlled under an ISO 13485 quality system, with biocompatibility and risk inputs to ISO 10993 and ISO 14971.
         </p>
     </section>
 
     <section>
         <h2>Experience</h2>
-        
-        <div class="section-content">
-            <div class="job-title">Research Engineer</div>
-            <div class="company-date">
-                <span>Multi-Scale Medical Robotics Center Limited (MRC)</span>
-                <span>Mar 2024 - Present</span>
+
+        <div class="entry">
+            <div class="entry-header">
+                <div class="job-title">Research Engineer</div>
+                <div class="company-date">
+                    <span>Multi-Scale Medical Robotics Center Limited (MRC)</span>
+                    <span>Mar 2024 &ndash; Present</span>
+                </div>
             </div>
             <ul>
                 <li>Designed a magnetic retractor endoclip and a robotic-arm vehicle for a countertraction system used in endoscopic submucosal dissection (ESD), taking the hardware from concept to human clinical cases and supporting the surgical team during evaluation.</li>
@@ -216,108 +390,130 @@
             </ul>
         </div>
 
-        <div class="section-content">
-            <div class="job-title">Mechanical Engineer</div>
-            <div class="company-date">
-                <span>Avalon SteriTech Limited</span>
-                <span>Aug 2022 - Jan 2024</span>
+        <div class="entry">
+            <div class="entry-header">
+                <div class="job-title">Mechanical Engineer</div>
+                <div class="company-date">
+                    <span>Avalon SteriTech Limited</span>
+                    <span>Aug 2022 &ndash; Jan 2024</span>
+                </div>
             </div>
             <ul>
-                <li>Designed and built next-generation disinfection robots so the mechanical structure and performance met specification.</li>
-                <li>Prepared 3D models and 2D drawings for prototypes, tooling, and procurement.</li>
-                <li>Worked with Quality on in-process checks and production test plans aligned with ISO requirements.</li>
+                <li>Led mechanical development for next-generation autonomous disinfection robots and IoT hardware, translating client requirements into cost-effective, functional mechanical systems.</li>
+                <li>Prepared 3D CAD models and 2D engineering drawings for prototyping, tooling, and procurement, and coordinated EVT/DVT engineering verifications with design houses, laboratories, and contract manufacturers in Mainland China.</li>
+                <li>Collaborated with software, electronics, procurement, and quality teams to resolve manufacturing issues and implement in-process checks and production test plans aligned with ISO quality standards.</li>
             </ul>
         </div>
 
-        <div class="section-content">
-            <div class="job-title">Senior Mechanical Engineer</div>
-            <div class="company-date">
-                <span>Chicony Power Technology Hong Kong Ltd.</span>
-                <span>Jul 2021 - Jul 2022</span>
+        <div class="entry">
+            <div class="entry-header">
+                <div class="job-title">Senior Mechanical Engineer</div>
+                <div class="company-date">
+                    <span>Chicony Power Technology Hong Kong Ltd.</span>
+                    <span>Jun 2021 &ndash; Jul 2022</span>
+                </div>
             </div>
             <ul>
-                <li>Designed power-supply mechanics in Creo, then verified design changes and troubleshot mechanical issues.</li>
-                <li>Prepared engineering documents and supported customers on mechanical-design questions.</li>
+                <li>Executed power-supply unit (PSU) mechanical design and thermal simulation in Creo, verifying design improvements and troubleshooting mechanical and thermal issues.</li>
+                <li>Prepared engineering documentation and provided technical mechanical-design support to customers and cross-functional teams.</li>
             </ul>
         </div>
 
-        <div class="section-content">
-            <div class="job-title">Mechanical Engineer</div>
-            <div class="company-date">
-                <span>Arctic (HK) Limited</span>
-                <span>Dec 2016 - Jun 2021</span>
+        <div class="entry">
+            <div class="entry-header">
+                <div class="job-title">Mechanical Engineer</div>
+                <div class="company-date">
+                    <span>Arctic (HK) Limited</span>
+                    <span>Dec 2016 &ndash; Jun 2021</span>
+                </div>
             </div>
             <ul>
-                <li>Defined new cooling-product concepts, compared calculated thermal performance with prototype tests, and released designs for mass production.</li>
-                <li>Worked with engineering to turn those concepts into manufacturable parts.</li>
-                <li>Prepared and reviewed technical documents so production could start with the design closed.</li>
+                <li>Defined new CPU air-cooling product concepts, validated theoretical thermal performance against prototype tests, and transferred designs into mass production with manufacturing partners.</li>
+                <li>Developed and implemented new in-house product testing facilities to strengthen design verification and continuous product improvement.</li>
+                <li>Prepared and reviewed engineering documentation for smooth mass-production launches; recognized as ARCTIC Employee of the Year (2018).</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-header">
+                <div class="job-title">Draftsman / Quality Assurance</div>
+                <div class="company-date">
+                    <span>East Wind Company Limited</span>
+                    <span>Jan 2015 &ndash; Nov 2016</span>
+                </div>
+            </div>
+            <ul>
+                <li>Created SolidWorks product drawings, programmed CNC machines, built and tested prototypes, and conducted incoming, in-process, and finished-goods quality inspection.</li>
             </ul>
         </div>
     </section>
 
     <section>
         <h2>Education</h2>
-        <div class="section-content">
-            <div class="job-title">MSc Mechanical Engineering (Product Development and Analysis)</div>
-            <div class="company-date">
-                <span>The Hong Kong Polytechnic University (part-time)</span>
-                <span>2017 - 2020</span>
+        <div class="entry">
+            <div class="entry-header">
+                <div class="job-title">MSc Mechanical Engineering (Product Development and Analysis)</div>
+                <div class="company-date">
+                    <span>The Hong Kong Polytechnic University (part-time)</span>
+                    <span>2017 &ndash; 2020</span>
+                </div>
             </div>
         </div>
-        <div class="section-content">
-            <div class="job-title">BEng (Hons) Product Analysis & Engineering Design</div>
-            <div class="company-date">
-                <span>The Hong Kong Polytechnic University</span>
-                <span>2011 - 2014</span>
+        <div class="entry">
+            <div class="entry-header">
+                <div class="job-title">BEng (Hons) Product Analysis &amp; Engineering Design</div>
+                <div class="company-date">
+                    <span>The Hong Kong Polytechnic University</span>
+                    <span>2011 &ndash; 2014</span>
+                </div>
             </div>
         </div>
     </section>
 
     <section>
-        <h2>Expertise & Skills</h2>
-        <div class="skills-container section-content">
-            <span class="skill-tag">Mechanical Design</span>
-            <span class="skill-tag">Medical Robotics</span>
-            <span class="skill-tag">SolidWorks</span>
-            <span class="skill-tag">Creo</span>
-            <span class="skill-tag">STM32 & Sensors</span>
-            <span class="skill-tag">DFM / DFA</span>
-            <span class="skill-tag">FDM / SLA / SLS</span>
-            <span class="skill-tag">Thermal Design</span>
-            <span class="skill-tag">ISO 13485 / 10993 / 14971</span>
-            <span class="skill-tag">Technical Documentation</span>
+        <h2>Expertise &amp; Skills</h2>
+        <div class="skill-groups">
+            <div class="skill-row">
+                <span class="skill-label">Mechanical &amp; CAD Design</span>
+                <div class="skill-items">
+                    <span class="skill-tag">SolidWorks</span>
+                    <span class="skill-tag">Creo</span>
+                    <span class="skill-tag">Tolerance Analysis</span>
+                    <span class="skill-tag">Thermal Simulation &amp; Design</span>
+                    <span class="skill-tag">DFM / DFA</span>
+                </div>
+            </div>
+            <div class="skill-row">
+                <span class="skill-label">Mechatronics &amp; Prototyping</span>
+                <div class="skill-items">
+                    <span class="skill-tag">Medical Robotics</span>
+                    <span class="skill-tag">STM32 &amp; Sensors</span>
+                    <span class="skill-tag">FDM / SLA / SLS</span>
+                    <span class="skill-tag">CNC Prototyping</span>
+                    <span class="skill-tag">EVT / DVT</span>
+                </div>
+            </div>
+            <div class="skill-row">
+                <span class="skill-label">Quality &amp; Regulatory</span>
+                <div class="skill-items">
+                    <span class="skill-tag">ISO 13485 (QMS)</span>
+                    <span class="skill-tag">ISO 10993 Inputs</span>
+                    <span class="skill-tag">ISO 14971 Inputs</span>
+                    <span class="skill-tag">Technical Documentation</span>
+                </div>
+            </div>
         </div>
     </section>
-    </div>
 
-<script>
-function downloadPDF() {
-    var btn = document.getElementById('downloadBtn');
-    function resetBtn() {
-        btn.disabled = false;
-        btn.textContent = 'Download PDF';
-    }
-    if (typeof html2pdf !== 'function') {
-        btn.textContent = 'PDF library failed to load';
-        return;
-    }
-    btn.disabled = true;
-    btn.textContent = 'Generating...';
-    var element = document.getElementById('resume');
-    var opt = {
-        margin:       0.4,
-        filename:     'Lau_Ka_Ming_Resume.pdf',
-        image:        { type: 'jpeg', quality: 0.98 },
-        html2canvas:  { scale: 1.5, useCORS: true },
-        jsPDF:        { unit: 'in', format: 'a4', orientation: 'portrait' },
-        pagebreak:    { mode: ['css', 'legacy'], avoid: ['.section-content', 'h2', 'header'] }
-    };
-    try {
-        html2pdf().set(opt).from(element).save().then(resetBtn).catch(resetBtn);
-    } catch (err) {
-        resetBtn();
-    }
-}
-</script>
+    <section>
+        <h2>Awards, Training &amp; Languages</h2>
+        <ul class="meta-list">
+            <li><strong>Award:</strong> Employee of the Year (2018) &mdash; ARCTIC (HK) Limited</li>
+            <li><strong>Training:</strong> SolidWorks Advanced Part &amp; Surface Modeling (2015)</li>
+            <li><strong>Languages:</strong> English, Cantonese (Native), Mandarin</li>
+        </ul>
+    </section>
+</main>
+
 </body>
 </html>
